@@ -1,0 +1,7 @@
+{
+    "nombre": "digitech store valencia",
+    "ivaGeneral": 21,
+    "ventaAtciva": true,
+    "methodosPAgo": ["tarjeta","bizum","transferncia"],
+    "telefoneosoporte": null
+}

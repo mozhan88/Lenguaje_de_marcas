@@ -1,0 +1,7 @@
+{
+    "nombre": "hotel Costa Valencia",
+    "estrella": 4,
+    "activo": true,
+    "servicios": ["wifi" , "parking"],
+    "web": null
+}

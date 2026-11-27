@@ -1,0 +1,146 @@
+{
+    "store": {
+        "generalInformation": {
+            "name": "digitech store valencia",
+            "vatApplied": "21%",
+            "free shopping from": 49.90,
+            "online sales activo": true
+        },
+        "address" : {
+            "calle": "colon 50",
+            "ciudad": "valencia",
+            "postal code": 46001,
+            "coordinates": [39.4697,-0.3774]
+        },
+        "contact": {
+            "email": "tienda@digitechstore.example",
+            "phone number": ["963112233" , "600112233" ],
+            "hours": "24-hours",
+            "support phone number": null
+        },
+        "payment method": ["card" , "bizum" , "bank transfer" , "paypal"]
+    },
+    "productos":[
+        {
+            "id": "p001",
+            "nombre": "Ratón Óptico \"pro\"",
+            "precio": 19.90,
+            "activo": true,
+            "ficha tecnica": {
+                "marca": "Logitech",
+                "garantia": "3 anos",
+                "inalambrico": true
+            },
+            "etiquetas": ["gaming","ergonomico","oferta"]
+
+        },
+        {
+            "id": "p002",
+            "nombre": "Teclado Mecánico RGB",
+            "precio": 29.90,
+            "activo": true,
+            "ficha tecnica": {
+                "marca": "Logitech",
+                "garantia": "3 anos",
+                "inalambrico": false
+            },
+            "etiquetas": ["gaming","ergonomico","oferta"]
+        },
+        {
+            "id": "p003",
+            "nombre": "Teclado Mecánico RGB",
+            "precio": 179.90,
+            "activo": false,
+            "ficha tecnica": {
+                "marca": "Logitech",
+                "garantia": "3 anos",
+                "inalambrico": false
+            },
+            "etiquetas": []
+        },
+        {
+            "clients":[
+             {
+                "idCliente": "C001",
+                "nombrre": "Juan Pérez",
+                "email": "juan@email.com",
+                "direccion": {
+                    "calle": "calle paz",
+                    "nombre": 12,
+                    "cuidad": "Valencia",
+                    "codigoPostal": 460003
+                },
+                "suscripcion vip": {
+                    "nivel": "gold",
+                    "descount": "10%"
+                },
+                "lista de desoso": ["p001","p003"]
+            },
+            {
+                "idCliente": "C002",
+                "nombrre": "Laura Gómez",
+                "email": "laura@email.com",
+                "direccion": {
+                    "calle": "calle Avenida del Cid",
+                    "nombre": 40,
+                    "cuidad": "Valencia",
+                    "codigoPostal":  46018
+                },
+                "suscripcion vip": null,
+                "lista de desoso": []
+            }
+        ],
+        "pedidos":[
+            {
+                "idPedidos": "ped01",
+                "cliente": "c001",
+                "fecha": "2026-11-05",
+                "estado": "entergado",
+                "pagdo": true,
+                "lineas": [
+                    {
+                        "producto": "p001",
+                        "perico": 19.99,
+                        "numero": 2
+                    },
+                    {
+                        "producto": "p002",
+                        "perico": 29.99,
+                        "numero": 1
+                    }
+                ],
+                "pago":{
+                    "methodo": "tarjeta",
+                    "total": 69.97,
+                    "entergado":{
+                        "subtotal": 69.97,
+                        "envio": 0.00
+                    }
+                },
+                "nota": "Dejar en conserjería"
+            },
+            {
+                "idPedidos": "ped01",
+                "cliente": "c001",
+                "fecha": "2026-11-05",
+                "estado": "entergado",
+                "pagdo": true,
+                "lineas": [
+                    {
+                        "producto": "p001",
+                        "perico": 19.99,
+                        "numero": 2
+                    },
+                    {
+                        "producto": "p002",
+                        "perico": 29.99,
+                        "numero": 1
+                    }
+                ],
+                "pago":null,
+                "nota": null
+            }
+        ]
+        }
+    ]
+}

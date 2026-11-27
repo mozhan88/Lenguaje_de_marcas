@@ -1,0 +1,205 @@
+{
+    "hotel": {
+        "datosGenerales":{
+            "nombre": "Hotel costa valencia",
+            "estrella": 4,
+            "activo": true,
+            "check-in": "14:00",
+            "check-out": "12:00"
+        },
+        "direccion": {
+            "calle": "Avenia del puerto",
+            "numero": 120,
+            "ciuadad": "valencia",
+            "codigoPostal": "46023",
+            "corodenadas": [39.4699 , 0.3763]
+        },
+        "contacto": {
+            "email": "reservas@costavalencia.example",
+            "Teléfonos": [
+                "961112233" , " 961112244"
+            ],
+            "web": null
+        },
+        "Servicios": [
+            "wifi" , "desayuno" , "parking" , "spa"
+        ],
+        "habitaciones" : [
+            {
+                "id": "H101",
+                "numero": 101,
+                "nombre": "Habitación doble ",
+                "prico": 89.90,
+                "capas": 2,
+                "disp": true,
+                "ubicacion": {
+                    "planta": 1,
+                    "view": "mar"
+                },
+                "valoracion": [4,5,5],
+                "equipamiento": ["tv","aire conditional", "minibar"]
+
+            },
+            {
+                "id": "H205",
+                "numero": 205,
+                "nombre": "Suite  \"mar\" ",
+                "prico": 189.00,
+                "capas": 4,
+                "disp": true,
+                "ubicacion": {
+                    "planta": 2,
+                    "view": "mar"
+                },
+                "valoracion": [5,5],
+                "equipamiento": ["tv","aire conditional", "jacuzzi" , "terraza"]
+            },
+            {
+                "id": "H310",
+                "numero": 310,
+                "nombre": "Individual económica",
+                "prico": 59.50,
+                "capas": 1,
+                "disp": false,
+                "ubicacion": {
+                    "planta": 3,
+                    "view": "ciudad"
+                },
+                "valoracion": [],
+                "equipamiento": []
+            }
+        ],
+        "cliente": [
+            {
+                "id": "c001",
+                "nombre": "luara gimenez",
+                "nacimiento": "1988-04-12",
+                "documento": {
+                    "tipo": "dni",
+                    "numero": "12345678"
+                },
+                "fidelidad": {
+                    "nivel": "oro",
+                    "puntos": 1250
+                },
+                "perferencias": ["planta alta" , "almohada extra"]
+            },
+            {
+                "id": "c002",
+                "nombre": "marc solder",
+                "nacimiento": "1984-04-12",
+                "documento": {
+                    "tipo": "passaporte",
+                    "code": "xk918273"
+                },
+                "fidelidad": null,
+                "perferencias": []
+            },
+            {
+                "id": "c003",
+                "nombre": "anna petrova",
+                "nacimiento": "1979-04-12",
+                "documento": {
+                    "tipo": "nie",
+                    "code": "ye918273"
+                },
+                "fidelidad": {
+                    "nivel": "plata",
+                    "puntos": " 430"
+                },
+                "perferencias": ["sin gluten"]
+            },
+            {
+                "id": "r001",
+                "cliente": "c001",
+                "habit": "H101",
+                "fecha": {
+                    "entera": "10/12/2026",
+                    "salida": "13/12/2026"
+                },
+                "pagada": true,
+                "extras": [
+                    {
+                        "tipo": "desayuno",
+                        "prico": 12.50,
+                        "counto": 3
+                    },
+                    {
+                        "tipo": "parking",
+                        "prico": 15.00,
+                        "counto": 3
+                    }
+                    
+                ],
+                "pago": {
+                    "modelo": "tarjeta",
+                    "total": 387.42,
+                    "gesglos":{
+                        "habitaction": 269.70,
+                        "extras": 82.50,
+                        "impuestos": 35.22
+                    },
+                    "nota": "lleegada tradia"
+                }
+            },
+            {
+                "id": "r002",
+                "cliente": "c002",
+                "habit": "H205",
+                "fecha": {
+                    "entera": "20/12/2026",
+                    "salida": "14/12/2026"
+                },
+                "pagada": false,
+                "extras": [],
+                "pago": null,
+                "nota": null
+                
+            },
+            {
+                "id": "r003",
+                "cliente": "c003",
+                "habit": "H201",
+                "fecha": {
+                    "entera": "10/12/2026",
+                    "salida": "13/12/2026"
+                },
+                "pagada": true,
+                "extras":
+                    {
+                        "tipo": "spa",
+                        "prico": 40.00,
+                        "counto": 1
+                    },
+
+                "pago": {
+                    "modelo": "transfrencia",
+                    "total": 347.42,
+                    "gesglos":{
+                        "habitaction": 269.70,
+                        "extras": 40.50,
+                        "impuestos": 30.22
+                    },
+                    "nota": "sin gouten en el desayuno"
+                }
+            },
+            {
+                "id": "r004",
+                "cliente": "c001",
+                "habit": "H205",
+                "fecha": {
+                    "entera": "10/12/2026",
+                    "salida": "13/12/2026"
+                },
+                "pagada": false,
+                "extras":[],
+                
+                "pago": null,
+                    
+                "nota": "sin gouten en el desayuno"
+                
+            }
+
+        ]
+    }
+}
