@@ -1,0 +1,17 @@
+{
+    "respuestas.registroCorregido": {
+    "id": 6,
+    "socioId": 3,
+    "bibliotecarioId": 1,
+    "fecha": "2026-10-22T10:00:00",
+    "devuelto": false,
+    "notas": "Renovacion solicitada"
+    }
+}
+    "respuestas.erroresDetectados": [
+    "La clave id no tiene comillas dobles.",
+    "socioId esta escrito como texto y debe ser un numero.",
+    "bibliotecarioId utiliza comillas simples.",
+    "False debe escribirse como false.",
+    "Hay una coma al final del objeto."
+]
